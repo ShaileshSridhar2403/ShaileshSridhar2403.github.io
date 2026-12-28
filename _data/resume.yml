@@ -1,0 +1,37 @@
+# Used by the Resume page. Jobs come from _experience, papers from _data/publications.yml.
+research:
+  - org: "BrachioLab, University of Pennsylvania"
+    position: "Research Associate"
+    dates: "Apr 2023 - Apr 2026"
+    points:
+      - "Researched interpretability of black-box models, especially transformers, and showed that missingness bias in feature attributions is a superficial artifact of model outputs"
+      - "Proposed MCal, a lightweight calibration method competitive with costly retraining across vision, language and tabular medical benchmarks (ICLR 2026)"
+  - org: "Nguyen Lab, Auburn University"
+    position: "Research Associate"
+    dates: "Mar 2022 - Aug 2022"
+    points:
+      - "Developed interpretability methods for vision-language models like CLIP, and found that removing important image features can increase model confidence"
+  - org: "PES University, with Prof. Snehanshu Saha"
+    position: "Research Assistant"
+    dates: "Mar 2019 - Jan 2020"
+    points:
+      - "Developed a novel adaptive learning rate and activation function for gene expression inference, matching a 2x larger state-of-the-art model (IJCNN 2020)"
+education:
+  - org: "University of Pennsylvania"
+    position: "MSE in Data Science"
+    dates: "2022 - 2024"
+    points:
+      - "Runner-up, Best Thesis Award, Data Science (DATS) program"
+      - "Head TA, Big Data Analytics; TA, Principles of Deep Learning"
+  - org: "PES University, Bangalore"
+    position: "B.Tech in Computer Science"
+    dates: "2016 - 2020"
+skills:
+  - name: "LLMs and agents"
+    items: "LLM APIs, MCP, Pydantic AI, LlamaIndex, RAG, QLoRA, Text2SQL/Text2Cypher, multi-agent orchestration, evals and observability"
+  - name: "Machine learning"
+    items: "PyTorch, TensorFlow, ONNX, TensorRT, scikit-learn, OpenCV, NumPy, Pandas"
+  - name: "Data and cloud"
+    items: "Snowflake, Neo4j, SQL, PostgreSQL, MongoDB, Spark, GCP (Cloud Run), AWS, Docker, CI/CD"
+  - name: "Languages and web"
+    items: "Python, TypeScript, JavaScript, FastAPI, React, Node.js, C++, Java, Linux shell"

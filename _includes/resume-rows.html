@@ -1,0 +1,7 @@
+<ul class="rows">
+  {% for r in include.items %}
+  <li><span class="when">{{ r.dates }}</span>
+    <div>{% if r.url %}<a class="title" href="{{ r.url | relative_url }}">{{ r.org }}</a>{% else %}<b>{{ r.org }}</b>{% endif %}<span class="sub">{{ r.position }}</span>
+    {% assign points = r.highlights | default: r.points %}{% if points %}<ul class="points">{% for p in points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}</div></li>
+  {% endfor %}
+</ul>
