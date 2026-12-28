@@ -1,10 +1,17 @@
 ---
-layout: archive
+layout: default
 ---
-
-{{ content }}
-
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-<div class="entries-{{ entries_layout }}">
-  {% include documents-collection.html collection=page.collection sort_by=page.sort_by sort_order=page.sort_order type=entries_layout %}
+<div class="doc">
+  <h1>{{ page.title }}</h1>
+  {{ content }}
+  {% if page.show_publications %}<h2>Publications</h2>{% include publications.html %}<h2>All research projects</h2>{% endif %}
+  {% assign entries = site[page.collection] %}
+  {% if page.sort_by %}{% assign entries = entries | sort: page.sort_by %}{% endif %}
+  <ul class="rows">
+    {% for e in entries %}
+    <li>{% if e.dates %}<span class="when">{{ e.dates }}</span>{% endif %}
+      <div><a class="title" href="{{ e.url | relative_url }}">{{ e.org | default: e.title }}</a>{% if e.position %} <span class="sub">{{ e.position }}</span>{% endif %}
+      {% if e.highlights %}<ul class="points">{% for h in e.highlights %}<li>{{ h }}</li>{% endfor %}</ul><p><a href="{{ e.url | relative_url }}">More about this role</a></p>{% else %}<p>{{ e.excerpt | strip_html }}</p>{% endif %}</div></li>
+    {% endfor %}
+  </ul>
 </div>

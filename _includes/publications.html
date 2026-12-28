@@ -1,0 +1,15 @@
+<ul class="pubs">
+  {% for p in site.data.publications %}
+  <li>
+    <a class="thumb" href="{{ p.page | relative_url }}" tabindex="-1" aria-hidden="true">{% if p.thumb %}<img src="{{ p.thumb | relative_url }}" alt="">{% else %}<span>{{ p.tag }}</span>{% endif %}</a>
+    <div>
+      <h3><a href="{{ p.page | relative_url }}">{{ p.title }}</a></h3>
+      <p class="authors">{{ p.authors | replace: "Shailesh Sridhar", "<b>Shailesh Sridhar</b>" }}</p>
+      <p class="venue">{{ p.venue }}</p>
+      {% if p.note %}<p class="note">{{ p.note }}</p>{% endif %}
+      {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+      <p class="links">{% for l in p.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

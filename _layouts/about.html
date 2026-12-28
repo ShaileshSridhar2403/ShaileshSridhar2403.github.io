@@ -1,0 +1,56 @@
+---
+layout: default
+---
+<header class="hero">
+  <img src="{{ '/assets/images/profile-web.jpg' | relative_url }}" alt="Portrait of {{ site.author.name }}" width="560" height="560" fetchpriority="high">
+  <div>
+    <h1>{{ site.author.name }}</h1>
+    <p class="role">{{ page.role }}</p>
+    {% include links.html %}
+  </div>
+</header>
+
+<section class="bio">
+{{ content }}
+</section>
+
+<section>
+  <h2>News</h2>
+  <ul class="rows tight">
+    {% for n in site.data.news %}<li><span class="when">{{ n.when }}</span><div>{{ n.text | markdownify | remove: "<p>" | remove: "</p>" }}</div></li>{% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  {% include publications.html %}
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <ul class="rows">
+    {% assign jobs = site.experience | sort: "weight" %}
+    {% for job in jobs %}
+    <li><span class="when">{{ job.dates }}</span>
+      <div><a class="title" href="{{ job.url | relative_url }}">{{ job.org }}</a><span class="sub">{{ job.position }}</span>
+      <p>{{ job.excerpt | strip_html }}</p></div></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <ul class="cards">
+    {% for p in site.projects %}
+    <li><a class="title" href="{{ p.url | relative_url }}">{{ p.short | default: p.title }}</a>
+      <p>{{ p.summary | default: p.excerpt | strip_html }}</p></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2 id="service">Academic service and teaching</h2>
+  <ul class="rows tight">
+    {% for s in site.data.service %}<li><span class="when">{{ s.role }}</span><div>{{ s.items | join: ", " | markdownify | remove: "<p>" | remove: "</p>" }}</div></li>{% endfor %}
+  </ul>
+</section>

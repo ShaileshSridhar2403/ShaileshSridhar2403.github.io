@@ -1,7 +1,7 @@
 ---
 title: "Writing"
 layout: category
-permalink: /posts/writing/
+permalink: /writing/
 taxonomy: writing
 author_profile: true
 --- 

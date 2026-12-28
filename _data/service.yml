@@ -1,0 +1,7 @@
+# Newest first within each line.
+- role: "Reviewer"
+  items: ["ICLR 2027", "NeurIPS 2026"]
+- role: "Workshop reviewer"
+  items: ["[SAFER](https://safer-workshop.github.io/) at MICCAI 2026"]
+- role: "Teaching, Penn"
+  items: ["Big Data Analytics (Head TA)", "Principles of Deep Learning (TA)"]

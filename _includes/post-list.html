@@ -1,0 +1,7 @@
+<ul class="rows">
+  {% for post in site.categories[include.category] %}
+  <li><span class="when">{{ post.date | date: "%b %Y" }}</span>
+    <div><a class="title" href="{{ post.link | default: post.url | relative_url }}">{{ post.title }}</a>
+    <p>{{ post.excerpt | strip_html }}</p></div></li>
+  {% endfor %}
+</ul>

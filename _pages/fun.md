@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Fun"
 permalink: /fun/
 layout: single

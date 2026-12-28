@@ -1,17 +1,17 @@
 ---
 title: "Machine Learning Engineer - Oatmeal Health"
-excerpt: "Developing multi-task learning pipelines for lung cancer nodule risk prediction"
-weight: 1
+excerpt: "Multi-task 3D vision and CT foundation models for lung nodule risk prediction"
+weight: 2
+org: "Oatmeal Health"
+position: "Machine Learning Engineer"
+dates: "Nov 2024 - Jan 2025"
+highlights:
+  - "Improved a multi-task 3D vision model for lung nodule risk prediction on CT scans by ~4%"
+  - "Led downstream task design and evaluation for a self-supervised 3D CT foundation model"
 ---
 
-### Role
-Machine Learning Engineer (Part time)  
-November 2024 - Present
+### Lung nodule risk prediction
 
-### Lung Cancer Nodule Risk Pipeline
+* Improved a multi-task 3D vision model for lung nodule risk prediction on CT scans by ~4%, researching and implementing gradient-based loss balancing across tasks
 
-* Designing and implementing multi-task learning pipeline on 3D CT Scan images for lung nodule risk prediction
-
-* Fine-tuning said pipeline, which includes large foundation model for CT Scans
-
-* Improved malignancy risk prediction by ~4% using hybrid architectures and foundation model fine-tuning 
+* Led downstream task design and evaluation for a self-supervised 3D CT foundation model, and contributed to its pretraining strategy

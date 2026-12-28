@@ -9,7 +9,7 @@ weight: 4
 Used knowledge graph enhanced word embeddings to achieve high performance on real word error correction in text. This work was completed as an undergraduate thesis at PES University under the guidance of Bhaskarjyoti Das.
 
 
-* Curated Task and Banchmark for real world error correction
+* Curated task and benchmark for real world error correction
 
 * Utilized semantic and syntactic structure of language along with knowledge graph enhanced word embeddings to achieve high performance on real world error correction tasks
 

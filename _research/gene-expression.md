@@ -9,7 +9,7 @@ header:
 
 ### Overview
 
-* Proposed a novel adaptive learning rate based on the Lipschitz conntinous property of Mean Square Error to compute learning rate in shallow neural networks
+* Proposed a novel adaptive learning rate based on the Lipschitz continuous property of Mean Square Error to compute learning rate in shallow neural networks
 
 * Proposed a novel differentiable activation function, A-ReLU, which works well in conjunction with said adaptive learning rate
 

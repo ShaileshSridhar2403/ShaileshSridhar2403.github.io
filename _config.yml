@@ -19,11 +19,11 @@ minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt"
 
 # Site Settings
 locale                   : "en-US"
-title                    : "My Website"
+title                    : "Shailesh Sridhar"
 title_separator          : "-"
-subtitle                 : "🚧 Under Development"  # This will appear under your site title
+subtitle                 : # This will appear under your site title
 name                     : "Shailesh Sridhar"
-description              : "Machine Learning Engineer and Researcher | Computer Vision, LLMs and Interpretability"
+description              : "AI/ML Engineer | Agentic Systems, Computer Vision and Interpretability"
 url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -108,20 +108,23 @@ analytics:
 # Site Author
 author:
   name             : "Shailesh Sridhar"
-  avatar           : "/assets/images/profile.jpg"
-  bio              : "Machine Learning Engineer and Researcher | Computer Vision, LLMs and Interpretability"
+  avatar           : "/assets/images/profile-web.jpg"
+  bio              : "AI/ML Engineer | Agentic Systems, Computer Vision and Interpretability"
   location         : "Chicago"
   email            :
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:shai2403@seas.upenn.edu"
+      url: "mailto:shailesh.sridhar@gmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/ShaileshSridhar2403"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/shailesh-sridhar-441baa156/"
+    - label: "X"
+      icon: "fab fa-fw fa-x-twitter"
+      url: "https://x.com/ShaileshSridhar"
 
 # Site Footer
 footer:

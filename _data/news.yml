@@ -1,0 +1,9 @@
+# Newest first. Text can use Markdown links.
+- when: "2026"
+  text: "Reviewed for NeurIPS 2026 and ICLR 2027."
+- when: "Feb 2026"
+  text: "[Our paper on mitigating missingness bias in feature attribution](/research/interpretability-bias/) was accepted to ICLR 2026."
+- when: "Apr 2025"
+  text: "Joined [Teragonia](/experience/teragonia/) as an AI/ML engineer."
+- when: "2024"
+  text: "Finished my master's at Penn. My thesis was runner-up for the Data Science (DATS) program's Best Thesis Award."

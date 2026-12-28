@@ -1,4 +1,5 @@
 ---
+published: false
 title: Blog
 layout: collection
 permalink: /Blog/

@@ -1,0 +1,27 @@
+# Newest first. Use thumb for a picture, or tag for a short label.
+- title: "Missingness Bias Calibration in Feature Attribution Explanations"
+  authors: "Shailesh Sridhar, Anton Xue, Eric Wong"
+  venue: "International Conference on Learning Representations (ICLR), 2026"
+  note: "Runner-up, Best Thesis Award, Penn Data Science (DATS)"
+  summary: "Feature attribution methods like LIME and SHAP explain a prediction by removing parts of the input. Removing them can itself skew the model's output, which distorts the explanation. This is missingness bias. MCal corrects it by fine-tuning a linear head on a frozen model, and is competitive with full retraining."
+  thumb: /assets/images/research/mcal-thumb.png
+  page: /research/interpretability-bias/
+  links:
+    - { label: "Paper", url: "https://openreview.net/forum?id=9AbJO130G8" }
+    - { label: "PDF", url: "/assets/files/MCal.pdf" }
+    - { label: "Code", url: "https://github.com/ShaileshSridhar2403/MCal" }
+- title: "Tendulkar's Cat and Schrödinger's Bat: Knowledge-Enhanced Real-Word Error Correction"
+  authors: "Shailesh Sridhar, E. Saahitya, S. S. Sundaram, B. Das"
+  tag: "Springer 2021"
+  venue: "Emerging Technologies in Data Mining and Information Security, Springer, 2021"
+  page: /research/knowledge-graph-error-correction/
+  links:
+    - { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-981-15-9774-9_37" }
+- title: "Parsimonious Computing: A Minority Training Regime for Effective Prediction in Large Microarray Expression Data Sets"
+  authors: "Shailesh Sridhar, S. Saha, A. Shaikh, R. Yedida, S. Saha"
+  tag: "IJCNN 2020"
+  venue: "International Joint Conference on Neural Networks (IJCNN), 2020"
+  page: /research/gene-expression/
+  links:
+    - { label: "Paper", url: "https://arxiv.org/abs/2005.08442" }
+    - { label: "Code", url: "https://github.com/ShaileshSridhar2403/Parsimony-Computing-Gene-Expression-Inference-with-LALR" }
