@@ -6,14 +6,14 @@ org: "Teragonia"
 position: "AI/Machine Learning Engineer"
 dates: "Apr 2025 - Present"
 highlights:
-  - "Co-lead an agentic analytics system for enterprise data, deployed to multiple clients at 85-90% accuracy"
+  - "Co-leading an agentic analytics system for enterprise data, deployed to multiple clients at 85-90% accuracy"
   - "Built its reasoning memory, set up its offline and regression evals, and cut cost per answer by ~40%"
   - "Built the company's first production web agent, and an LLM workflow that explains SHAP outputs in plain language"
 ---
 
 ### Natural-language analytics over enterprise data
 
-* Co-led end-to-end development of an agentic analytics system over SQL databases and a knowledge graph, with a semantic layer, custom tools, guardrails and observability
+* Co-leading end-to-end development of an agentic analytics system over SQL databases and a knowledge graph, with a semantic layer, custom tools, guardrails and observability
   * Deployed to multiple clients at 85-90% accuracy
 * Co-designed the agent's memory system and built its reasoning memory, which reuses verified SQL/Cypher on follow-up questions
 * Established offline and regression evals using expert golden sets, real production traffic and synthetic data
